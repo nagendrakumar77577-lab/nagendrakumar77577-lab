@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Nagendra Kumar 👋
 
-<!--
-**nagendrakumar77577-lab/nagendrakumar77577-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI & ML student at MS Ramaiah University (2027)
+💻 Interested in Machine Learning, Cybersecurity & Data Analytics
+📍 Bangalore, India
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+Python | Java | HTML | CSS | SQL | Google Analytics 4
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📜 Certifications
+- Google Analytics 4
+- Cybersecurity Analyst (TATA Forage)
+- AI for All
+
+## 📫 Connect with me
+[LinkedIn](https://www.linkedin.com/in/nagendra-kumar-vadanapalli-4622a9244?utm_source=share_via&utm_content=profile&utm_medium=member_android)
